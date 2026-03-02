@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE FixtureDefinition>
+<FixtureDefinition xmlns="http://www.qlcplus.org/FixtureDefinition">
+ <Creator>
+  <Name>Q Light Controller Plus</Name>
+  <Version>5.1.0</Version>
+  <Author>Tom</Author>
+ </Creator>
+ <Manufacturer>Light4Me</Manufacturer>
+ <Model>30 Spot Ring</Model>
+ <Type>Moving Head</Type>
+ <Channel Name="Pan" Preset="PositionPan"/>
+ <Channel Name="Pan Fine" Preset="PositionPanFine"/>
+ <Channel Name="Tilt" Preset="PositionTilt"/>
+ <Channel Name="Tilt Fine" Preset="PositionTiltFine"/>
+ <Channel Name="Color wheel">
+  <Group Byte="0">Colour</Group>
+  <Capability Min="0" Max="139">Color Selection</Capability>
+  <Capability Min="140" Max="255">Automatic Color Change [slow-fast]</Capability>
+ </Channel>
+ <Channel Name="Gobo wheel">
+  <Group Byte="0">Gobo</Group>
+  <Capability Min="0" Max="63">Static Gobo</Capability>
+  <Capability Min="64" Max="127">Gobo Shake</Capability>
+  <Capability Min="128" Max="255">Automatic Gobo change [slow-fast]</Capability>
+ </Channel>
+ <Channel Name="Strobe" Preset="ShutterStrobeSlowFast"/>
+ <Channel Name="Dimmer" Preset="IntensityDimmer"/>
+ <Channel Name="Pan/Tilt Speed" Preset="SpeedPanTiltFastSlow"/>
+ <Channel Name="Auto &amp; Sound Modes">
+  <Group Byte="0">Maintenance</Group>
+  <Capability Min="0" Max="59">No function</Capability>
+  <Capability Min="60" Max="84">Auto Mode 3</Capability>
+  <Capability Min="85" Max="109">Auto Mode 2</Capability>
+  <Capability Min="110" Max="134">Auto Mode 1</Capability>
+  <Capability Min="135" Max="159">Auto Mode 0</Capability>
+  <Capability Min="160" Max="184">Sound Mode 3</Capability>
+  <Capability Min="185" Max="209">Sound Mode 2</Capability>
+  <Capability Min="210" Max="234">Sound Mode 1</Capability>
+  <Capability Min="235" Max="255">Sound Mode 0</Capability>
+ </Channel>
+ <Channel Name="Reset &amp; Control of X,Y">
+  <Group Byte="0">Maintenance</Group>
+  <Capability Min="0" Max="20">No Function</Capability>
+  <Capability Min="21" Max="100">X-Axis Control</Capability>
+  <Capability Min="101" Max="200">Y-Axis Control</Capability>
+  <Capability Min="201" Max="255">Reset</Capability>
+ </Channel>
+ <Channel Name="Ring">
+  <Group Byte="0">Effect</Group>
+  <Capability Min="0" Max="4">No function</Capability>
+  <Capability Min="5" Max="49">Single-color</Capability>
+  <Capability Min="50" Max="109">Color Mixing</Capability>
+  <Capability Min="110" Max="255">Auto Mode</Capability>
+ </Channel>
+ <Mode Name="Normal 12CH">
+  <Channel Number="0">Pan</Channel>
+  <Channel Number="1">Pan Fine</Channel>
+  <Channel Number="2">Tilt</Channel>
+  <Channel Number="3">Tilt Fine</Channel>
+  <Channel Number="4">Color wheel</Channel>
+  <Channel Number="5">Gobo wheel</Channel>
+  <Channel Number="6">Strobe</Channel>
+  <Channel Number="7">Dimmer</Channel>
+  <Channel Number="8">Pan/Tilt Speed</Channel>
+  <Channel Number="9">Auto &amp; Sound Modes</Channel>
+  <Channel Number="10">Reset &amp; Control of X,Y</Channel>
+  <Channel Number="11">Ring</Channel>
+ </Mode>
+ <Mode Name="Normal 10CH">
+  <Channel Number="0">Pan</Channel>
+  <Channel Number="1">Tilt</Channel>
+  <Channel Number="2">Color wheel</Channel>
+  <Channel Number="3">Gobo wheel</Channel>
+  <Channel Number="4">Strobe</Channel>
+  <Channel Number="5">Dimmer</Channel>
+  <Channel Number="6">Pan/Tilt Speed</Channel>
+  <Channel Number="7">Auto &amp; Sound Modes</Channel>
+  <Channel Number="8">Reset &amp; Control of X,Y</Channel>
+  <Channel Number="9">Ring</Channel>
+ </Mode>
+ <Physical>
+  <Bulb Type="HMI 400W" Lumens="44" ColourTemperature="0"/>
+  <Dimensions Weight="0.29" Width="2" Height="6" Depth="5"/>
+  <Lens Name="Other" DegreesMin="0" DegreesMax="0"/>
+  <Focus Type="Head" PanMax="590" TiltMax="272"/>
+  <Layout Width="4" Height="1"/>
+  <Technical PowerConsumption="63" DmxConnector="Other"/>
+ </Physical>
+</FixtureDefinition>
