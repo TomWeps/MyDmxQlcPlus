@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE Workspace>
-<Workspace xmlns="http://www.qlcplus.org/Workspace" CurrentWindow="FIXANDFUNC">
+<Workspace xmlns="http://www.qlcplus.org/Workspace" CurrentWindow="IOMGR">
  <Creator>
   <Name>Q Light Controller Plus</Name>
   <Version>5.1.0</Version>
@@ -10,8 +10,11 @@
   <InputOutputMap>
    <BeatGenerator BeatType="Internal" BPM="120"/>
    <Universe Name="Universe 1" ID="0">
-    <Output Plugin="DMX USB" UID="FT232R USB UART (S/N: BG01UFYZ)" Line="0">
-     <PluginParameters UniverseChannels="24"/>
+    <Output Plugin="DMX USB" UID="None" Line="0"/>
+   </Universe>
+   <Universe Name="Universe 2" ID="1">
+    <Output Plugin="ArtNet" UID="10.0.0.66" Line="0">
+     <PluginParameters outputIP="10.0.0.133"/>
     </Output>
    </Universe>
   </InputOutputMap>
@@ -20,7 +23,7 @@
    <Model>30 Spot Ring</Model>
    <Mode>Normal 12CH</Mode>
    <ID>0</ID>
-   <Name>30 Spot Ring [1]</Name>
+   <Name>Spot [L]</Name>
    <Universe>0</Universe>
    <Address>0</Address>
    <Channels>12</Channels>
@@ -30,10 +33,70 @@
    <Model>30 Spot Ring</Model>
    <Mode>Normal 12CH</Mode>
    <ID>1</ID>
-   <Name>30 Spot Ring [2]</Name>
+   <Name>Spot [P]</Name>
    <Universe>0</Universe>
    <Address>12</Address>
    <Channels>12</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>WiZ</Manufacturer>
+   <Model>WiZ</Model>
+   <Mode>RGB Dimmer</Mode>
+   <ID>8</ID>
+   <Name>WiZ [TV]</Name>
+   <Universe>1</Universe>
+   <Address>0</Address>
+   <Channels>4</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>WiZ</Manufacturer>
+   <Model>WiZ</Model>
+   <Mode>RGB Dimmer</Mode>
+   <ID>9</ID>
+   <Name>WiZ [1]</Name>
+   <Universe>1</Universe>
+   <Address>4</Address>
+   <Channels>4</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>WiZ</Manufacturer>
+   <Model>WiZ</Model>
+   <Mode>RGB Dimmer</Mode>
+   <ID>10</ID>
+   <Name>WiZ [2]</Name>
+   <Universe>1</Universe>
+   <Address>8</Address>
+   <Channels>4</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>WiZ</Manufacturer>
+   <Model>WiZ</Model>
+   <Mode>RGB Dimmer</Mode>
+   <ID>11</ID>
+   <Name>WiZ [3]</Name>
+   <Universe>1</Universe>
+   <Address>12</Address>
+   <Channels>4</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>WiZ</Manufacturer>
+   <Model>WiZ</Model>
+   <Mode>RGB Dimmer</Mode>
+   <ID>12</ID>
+   <Name>WiZ [4]</Name>
+   <Universe>1</Universe>
+   <Address>16</Address>
+   <Channels>4</Channels>
+  </Fixture>
+  <Fixture>
+   <Manufacturer>WiZ</Manufacturer>
+   <Model>WiZ</Model>
+   <Mode>RGB Dimmer</Mode>
+   <ID>13</ID>
+   <Name>WiZ [K]</Name>
+   <Universe>1</Universe>
+   <Address>20</Address>
+   <Channels>4</Channels>
   </Fixture>
   <FixtureGroup ID="0">
    <Name>All Heads</Name>
@@ -65,10 +128,16 @@
    <Font>Arial,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
    <ChannelStyle>0</ChannelStyle>
    <ValueStyle>0</ValueStyle>
-   <Grid Width="5" Height="3" Depth="5" Units="0" POV="2"/>
+   <Grid Width="5" Height="3" Depth="5" Units="0" POV="1"/>
    <StageItem>0</StageItem>
    <FxItem ID="0" XPos="993.107" YPos="2238.94" ZPos="1850.16"/>
    <FxItem ID="1" XPos="3841.13" YPos="2264.33" ZPos="1827.04"/>
+   <FxItem ID="8" XPos="2257.34" YPos="2035.63" ZPos="0"/>
+   <FxItem ID="9" XPos="4391.54" YPos="2016.07" ZPos="682.799"/>
+   <FxItem ID="10" XPos="4465.08" YPos="2122.34" ZPos="1227.94"/>
+   <FxItem ID="11" XPos="4640.8" YPos="1446.03" ZPos="3595.71"/>
+   <FxItem ID="12" XPos="4663.81" YPos="1493.91" ZPos="4465.73"/>
+   <FxItem ID="13" XPos="4686.81" YPos="1798.84" ZPos="2588.03"/>
   </Monitor>
  </Engine>
  <VirtualConsole>
