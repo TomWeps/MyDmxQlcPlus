@@ -10,7 +10,9 @@
   <InputOutputMap>
    <BeatGenerator BeatType="Internal" BPM="120"/>
    <Universe Name="Universe 1" ID="0">
-    <Input Plugin="MIDI" UID="Traktor Kontrol F1 - 1 Input" Line="0"/>
+    <Input Plugin="MIDI" UID="Traktor Kontrol F1 - 1 Input" Line="0">
+     <PluginParameters midichannel="12"/>
+    </Input>
     <Output Plugin="DMX USB" UID="None" Line="0"/>
    </Universe>
    <Universe Name="Universe 2" ID="1">
