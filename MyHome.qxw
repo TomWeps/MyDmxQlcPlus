@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE Workspace>
-<Workspace xmlns="http://www.qlcplus.org/Workspace" CurrentWindow="VC">
+<Workspace xmlns="http://www.qlcplus.org/Workspace" CurrentWindow="FIXANDFUNC">
  <Creator>
   <Name>Q Light Controller Plus</Name>
   <Version>5.1.0</Version>
@@ -13,11 +13,13 @@
     <Input Plugin="MIDI" UID="Traktor Kontrol F1 - 1 Input" Line="0">
      <PluginParameters midichannel="12"/>
     </Input>
-    <Output Plugin="DMX USB" UID="None" Line="0"/>
+    <Output Plugin="DMX USB" UID="FT232R USB UART (S/N: BG01UFYZ)" Line="0">
+     <PluginParameters UniverseChannels="24"/>
+    </Output>
    </Universe>
    <Universe Name="Universe 2" ID="1">
     <Output Plugin="ArtNet" UID="10.0.10.24" Line="0">
-     <PluginParameters outputIP="10.0.0.133"/>
+     <PluginParameters outputIP="10.0.0.10"/>
     </Output>
    </Universe>
   </InputOutputMap>
@@ -113,15 +115,6 @@
    <Head X="4" Y="5" Fixture="11">0</Head>
    <Head X="4" Y="6" Fixture="12">0</Head>
   </FixtureGroup>
-  <Function ID="0" Type="Scene" Name="New Scene" Hidden="True">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="13">3,0</FixtureVal>
-   <FixtureVal ID="12">3,0</FixtureVal>
-   <FixtureVal ID="11">3,0</FixtureVal>
-   <FixtureVal ID="10">3,0</FixtureVal>
-   <FixtureVal ID="9">3,0</FixtureVal>
-   <FixtureVal ID="8">3,0</FixtureVal>
-  </Function>
   <Function ID="1" Type="Chaser" Name="WiZ-Blue-Red" Path="WiZ-Others">
    <Speed FadeIn="0" FadeOut="0" Duration="4000"/>
    <Direction>Forward</Direction>
@@ -227,13 +220,75 @@
    <Step Number="0">16</Step>
    <Step Number="1">14</Step>
   </Function>
+  <Function ID="18" Type="EFX" Name="MH-symetric-flow" Path="MH-Sekwencje">
+   <Fixture>
+    <ID>0</ID>
+    <Head>0</Head>
+    <Mode>0</Mode>
+    <Direction>Forward</Direction>
+    <StartOffset>0</StartOffset>
+   </Fixture>
+   <Fixture>
+    <ID>1</ID>
+    <Head>0</Head>
+    <Mode>0</Mode>
+    <Direction>Backward</Direction>
+    <StartOffset>0</StartOffset>
+   </Fixture>
+   <PropagationMode>Parallel</PropagationMode>
+   <Speed FadeIn="0" FadeOut="0" Duration="8000"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm>Circle</Algorithm>
+   <Width>19</Width>
+   <Height>0</Height>
+   <Rotation>0</Rotation>
+   <StartOffset>0</StartOffset>
+   <IsRelative>0</IsRelative>
+   <Axis Name="X">
+    <Offset>154</Offset>
+    <Frequency>2</Frequency>
+    <Phase>90</Phase>
+   </Axis>
+   <Axis Name="Y">
+    <Offset>203</Offset>
+    <Frequency>3</Frequency>
+    <Phase>0</Phase>
+   </Axis>
+  </Function>
+  <Function ID="19" Type="Scene" Name="WH-Pos-1" Path="Halloween">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,207,1,213,2,0,3,0</FixtureVal>
+  </Function>
+  <Function ID="20" Type="Scene" Name="WH-Pos-2" Path="Halloween">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="1">0,122,1,90,2,127,3,255</FixtureVal>
+  </Function>
+  <Function ID="21" Type="Scene" Name="WH-Pos-3" Path="Halloween">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,214,1,198,2,42,3,170</FixtureVal>
+  </Function>
+  <Function ID="22" Type="Scene" Name="WH-Pos-4" Path="Halloween">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="1">0,234,1,77,2,213,3,82</FixtureVal>
+  </Function>
+  <Function ID="23" Type="Chaser" Name="WH-Chaser" Path="Halloween">
+   <Speed FadeIn="0" FadeOut="0" Duration="2000"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Default" FadeOut="Default" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="2000" FadeOut="0">19</Step>
+   <Step Number="1" FadeIn="0" Hold="2000" FadeOut="0">20</Step>
+   <Step Number="2" FadeIn="0" Hold="2000" FadeOut="0">21</Step>
+   <Step Number="3" FadeIn="0" Hold="2000" FadeOut="0">22</Step>
+  </Function>
   <Monitor DisplayMode="0" ShowLabels="0">
    <Font>Arial,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
    <ChannelStyle>0</ChannelStyle>
    <ValueStyle>0</ValueStyle>
    <Grid Width="5" Height="3" Depth="5" Units="0" POV="1"/>
    <StageItem>0</StageItem>
-   <FxItem ID="0" XPos="1004.6" YPos="1986.19" ZPos="10"/>
+   <FxItem ID="0" XPos="997.1" YPos="1986.19" ZPos="10"/>
    <FxItem ID="1" XPos="4000" YPos="1986.19" ZPos="10"/>
    <FxItem ID="8" XPos="2500" YPos="2000" ZPos="10"/>
    <FxItem ID="9" XPos="5000" YPos="2000" ZPos="682"/>
@@ -254,9 +309,6 @@
    <ShowEnableButton>True</ShowEnableButton>
    <Collapsed>False</Collapsed>
    <Disabled>False</Disabled>
-   <Enable>
-    <Input ID="2" Universe="0" Channel="7"/>
-   </Enable>
    <Frame Caption="" ID="0">
     <WindowState Visible="True" X="15" Y="0" Width="481" Height="406"/>
     <AllowResize>True</AllowResize>
@@ -271,7 +323,7 @@
      </Appearance>
      <Input ID="0" Universe="0" Channel="6"/>
      <SliderMode ValueDisplayStyle="Exact">GrandMaster</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="255"/>
+     <Level LowLimit="0" HighLimit="255" Value="0"/>
     </Slider>
     <Slider Caption="Strobe" ID="2" WidgetStyle="Slider" InvertedAppearance="false">
      <WindowState Visible="True" X="75" Y="45" Width="75" Height="210"/>
@@ -279,8 +331,8 @@
       <BackgroundColor>4282664004</BackgroundColor>
      </Appearance>
      <Input ID="0" Universe="0" Channel="7"/>
-     <SliderMode ValueDisplayStyle="Percentage">Level</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="255">
+     <SliderMode ValueDisplayStyle="Exact">Level</SliderMode>
+     <Level LowLimit="0" HighLimit="255" Value="0">
       <Channel Fixture="0">6</Channel>
       <Channel Fixture="1">6</Channel>
      </Level>
