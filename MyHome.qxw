@@ -301,6 +301,221 @@
    <FixtureVal ID="12">3,0</FixtureVal>
    <FixtureVal ID="13">3,0</FixtureVal>
   </Function>
+  <Function ID="26" Type="Scene" Name="MH-Purple" Path="MovingHeads/MH-Scenes-Colors">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">4,65,7,255</FixtureVal>
+   <FixtureVal ID="1">4,65,7,255</FixtureVal>
+  </Function>
+  <Function ID="27" Type="Scene" Name="MH-LightBlue" Path="MovingHeads/MH-Scenes-Colors">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">4,75,7,255</FixtureVal>
+   <FixtureVal ID="1">4,75,7,255</FixtureVal>
+  </Function>
+  <Function ID="28" Type="Scene" Name="MH-Dual-Red-Blue" Path="MovingHeads/MH-Scenes-Dual">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">4,12,7,255</FixtureVal>
+   <FixtureVal ID="1">4,32,7,255</FixtureVal>
+  </Function>
+  <Function ID="29" Type="Scene" Name="MH-Dual-Blue-Red" Path="MovingHeads/MH-Scenes-Dual">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">4,32,7,255</FixtureVal>
+   <FixtureVal ID="1">4,12,7,255</FixtureVal>
+  </Function>
+  <Function ID="30" Type="Scene" Name="MH-Dual-Green-Yellow" Path="MovingHeads/MH-Scenes-Dual">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">4,41,7,255</FixtureVal>
+   <FixtureVal ID="1">4,22,7,255</FixtureVal>
+  </Function>
+  <Function ID="31" Type="Scene" Name="MH-Dual-White-Blue" Path="MovingHeads/MH-Scenes-Dual">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">4,4,7,255</FixtureVal>
+   <FixtureVal ID="1">4,32,7,255</FixtureVal>
+  </Function>
+  <Function ID="32" Type="Scene" Name="MH-Pos-Room-High" Path="MovingHeads/MH-Scenes-Positions">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">0,170,1,170,2,109,3,8</FixtureVal>
+   <FixtureVal ID="1">0,170,1,170,2,109,3,8</FixtureVal>
+  </Function>
+  <Function ID="33" Type="Scene" Name="MH-Pos-TV-Wall" Path="MovingHeads/MH-Scenes-Positions">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">0,170,1,170,2,142,3,56</FixtureVal>
+   <FixtureVal ID="1">0,170,1,170,2,142,3,56</FixtureVal>
+  </Function>
+  <Function ID="34" Type="Scene" Name="MH-Pos-Outward" Path="MovingHeads/MH-Scenes-Positions">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">0,127,1,255,2,146,3,246</FixtureVal>
+   <FixtureVal ID="1">0,213,1,85,2,146,3,246</FixtureVal>
+  </Function>
+  <Function ID="35" Type="Scene" Name="MH-Pos-Inward" Path="MovingHeads/MH-Scenes-Positions">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">0,127,1,255,2,109,3,8</FixtureVal>
+   <FixtureVal ID="1">0,213,1,85,2,109,3,8</FixtureVal>
+  </Function>
+  <Function ID="36" Type="Scene" Name="MH-Pos-Asym" Path="MovingHeads/MH-Scenes-Positions">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">0,170,1,170,2,127,3,255</FixtureVal>
+   <FixtureVal ID="1">0,170,1,170,2,109,3,8</FixtureVal>
+  </Function>
+  <Function ID="37" Type="Scene" Name="MH-Gobo-Off" Path="MovingHeads/MH-Scenes-Gobo">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">5,4</FixtureVal>
+   <FixtureVal ID="1">5,4</FixtureVal>
+  </Function>
+  <Function ID="38" Type="Scene" Name="MH-Gobo-Sun" Path="MovingHeads/MH-Scenes-Gobo">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">5,12</FixtureVal>
+   <FixtureVal ID="1">5,12</FixtureVal>
+  </Function>
+  <Function ID="39" Type="Scene" Name="MH-Gobo-Star" Path="MovingHeads/MH-Scenes-Gobo">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">5,20</FixtureVal>
+   <FixtureVal ID="1">5,20</FixtureVal>
+  </Function>
+  <Function ID="40" Type="Scene" Name="MH-Gobo-Rose" Path="MovingHeads/MH-Scenes-Gobo">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">5,28</FixtureVal>
+   <FixtureVal ID="1">5,28</FixtureVal>
+  </Function>
+  <Function ID="41" Type="Scene" Name="MH-Gobo-Whirl" Path="MovingHeads/MH-Scenes-Gobo">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">5,36</FixtureVal>
+   <FixtureVal ID="1">5,36</FixtureVal>
+  </Function>
+  <Function ID="42" Type="Scene" Name="MH-Gobo-Flower" Path="MovingHeads/MH-Scenes-Gobo">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">5,44</FixtureVal>
+   <FixtureVal ID="1">5,44</FixtureVal>
+  </Function>
+  <Function ID="43" Type="Scene" Name="MH-Gobo-MultiStars" Path="MovingHeads/MH-Scenes-Gobo">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">5,52</FixtureVal>
+   <FixtureVal ID="1">5,52</FixtureVal>
+  </Function>
+  <Function ID="44" Type="Scene" Name="MH-Gobo-Triangles" Path="MovingHeads/MH-Scenes-Gobo">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">5,60</FixtureVal>
+   <FixtureVal ID="1">5,60</FixtureVal>
+  </Function>
+  <Function ID="45" Type="Scene" Name="MH-Ring-Off" Path="MovingHeads/MH-Scenes-Ring">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">11,0</FixtureVal>
+   <FixtureVal ID="1">11,0</FixtureVal>
+  </Function>
+  <Function ID="46" Type="Scene" Name="MH-Ring-Red" Path="MovingHeads/MH-Scenes-Ring">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">11,12</FixtureVal>
+   <FixtureVal ID="1">11,12</FixtureVal>
+  </Function>
+  <Function ID="47" Type="Scene" Name="MH-Ring-Mix" Path="MovingHeads/MH-Scenes-Ring">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">11,201</FixtureVal>
+   <FixtureVal ID="1">11,201</FixtureVal>
+  </Function>
+  <Function ID="48" Type="Scene" Name="MH-Ring-Auto" Path="MovingHeads/MH-Scenes-Ring">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">11,114</FixtureVal>
+   <FixtureVal ID="1">11,114</FixtureVal>
+  </Function>
+  <Function ID="49" Type="Scene" Name="MH-Pos-Inward-Wide" Path="MovingHeads/MH-Scenes-Positions">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">0,127,1,255,2,94,3,208</FixtureVal>
+   <FixtureVal ID="1">0,213,1,85,2,94,3,208</FixtureVal>
+  </Function>
+  <Function ID="50" Type="Scene" Name="MH-Pos-Outward-Wide" Path="MovingHeads/MH-Scenes-Positions">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">0,127,1,255,2,161,3,46</FixtureVal>
+   <FixtureVal ID="1">0,213,1,85,2,161,3,46</FixtureVal>
+  </Function>
+  <Function ID="51" Type="Scene" Name="MH-Pos-V-Room" Path="MovingHeads/MH-Scenes-Positions">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">0,191,1,255,2,109,3,8</FixtureVal>
+   <FixtureVal ID="1">0,149,1,85,2,109,3,8</FixtureVal>
+  </Function>
+  <Function ID="52" Type="Scene" Name="MH-Pos-A-Room" Path="MovingHeads/MH-Scenes-Positions">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">0,149,1,85,2,109,3,8</FixtureVal>
+   <FixtureVal ID="1">0,191,1,255,2,109,3,8</FixtureVal>
+  </Function>
+  <Function ID="53" Type="Scene" Name="MH-Pos-V-Wall" Path="MovingHeads/MH-Scenes-Positions">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">0,149,1,85,2,142,3,56</FixtureVal>
+   <FixtureVal ID="1">0,191,1,255,2,142,3,56</FixtureVal>
+  </Function>
+  <Function ID="54" Type="Scene" Name="MH-Pos-Left" Path="MovingHeads/MH-Scenes-Positions">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">0,213,1,85,2,109,3,8</FixtureVal>
+   <FixtureVal ID="1">0,213,1,85,2,109,3,8</FixtureVal>
+  </Function>
+  <Function ID="55" Type="Scene" Name="MH-Pos-Right" Path="MovingHeads/MH-Scenes-Positions">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">0,213,1,85,2,146,3,246</FixtureVal>
+   <FixtureVal ID="1">0,213,1,85,2,146,3,246</FixtureVal>
+  </Function>
+  <Function ID="56" Type="Scene" Name="MH-Pos-Asym-2" Path="MovingHeads/MH-Scenes-Positions">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">0,170,1,170,2,109,3,8</FixtureVal>
+   <FixtureVal ID="1">0,170,1,170,2,127,3,255</FixtureVal>
+  </Function>
+  <Function ID="57" Type="Scene" Name="MH-Pos-Split-1" Path="MovingHeads/MH-Scenes-Positions">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">0,170,1,170,2,109,3,8</FixtureVal>
+   <FixtureVal ID="1">0,170,1,170,2,142,3,56</FixtureVal>
+  </Function>
+  <Function ID="58" Type="Scene" Name="MH-Pos-Split-2" Path="MovingHeads/MH-Scenes-Positions">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">0,170,1,170,2,142,3,56</FixtureVal>
+   <FixtureVal ID="1">0,170,1,170,2,109,3,8</FixtureVal>
+  </Function>
+  <Function ID="59" Type="Scene" Name="MH-Pos-Cross-L" Path="MovingHeads/MH-Scenes-Positions">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">0,170,1,170,2,127,3,255</FixtureVal>
+   <FixtureVal ID="1">0,213,1,85,2,94,3,208</FixtureVal>
+  </Function>
+  <Function ID="60" Type="Scene" Name="MH-Pos-Cross-R" Path="MovingHeads/MH-Scenes-Positions">
+   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
+   <FixtureVal ID="0">0,127,1,255,2,94,3,208</FixtureVal>
+   <FixtureVal ID="1">0,170,1,170,2,127,3,255</FixtureVal>
+  </Function>
+  <Function ID="61" Type="Chaser" Name="MH-Chaser-In-Out" Path="MovingHeads/MH-Sekwencje">
+   <Speed FadeIn="1500" FadeOut="0" Duration="3588"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Default" Duration="Common"/>
+   <Step Number="0" FadeIn="1500" Hold="2088" FadeOut="0">35</Step>
+   <Step Number="1" FadeIn="1500" Hold="2088" FadeOut="0">34</Step>
+  </Function>
+  <Function ID="62" Type="Chaser" Name="MH-Chaser-Wide" Path="MovingHeads/MH-Sekwencje">
+   <Speed FadeIn="1500" FadeOut="0" Duration="3588"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Default" Duration="Common"/>
+   <Step Number="0" FadeIn="1500" Hold="2088" FadeOut="0">49</Step>
+   <Step Number="1" FadeIn="1500" Hold="2088" FadeOut="0">50</Step>
+  </Function>
+  <Function ID="63" Type="Chaser" Name="MH-Chaser-Left-Right" Path="MovingHeads/MH-Sekwencje">
+   <Speed FadeIn="1500" FadeOut="0" Duration="3588"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Default" Duration="Common"/>
+   <Step Number="0" FadeIn="1500" Hold="2088" FadeOut="0">54</Step>
+   <Step Number="1" FadeIn="1500" Hold="2088" FadeOut="0">55</Step>
+  </Function>
+  <Function ID="64" Type="Chaser" Name="MH-Chaser-Split" Path="MovingHeads/MH-Sekwencje">
+   <Speed FadeIn="1500" FadeOut="0" Duration="3588"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Default" Duration="Common"/>
+   <Step Number="0" FadeIn="1500" Hold="2088" FadeOut="0">57</Step>
+   <Step Number="1" FadeIn="1500" Hold="2088" FadeOut="0">58</Step>
+  </Function>
+  <Function ID="65" Type="Chaser" Name="MH-Chaser-Asym" Path="MovingHeads/MH-Sekwencje">
+   <Speed FadeIn="1500" FadeOut="0" Duration="3588"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Default" Duration="Common"/>
+   <Step Number="0" FadeIn="1500" Hold="2088" FadeOut="0">36</Step>
+   <Step Number="1" FadeIn="1500" Hold="2088" FadeOut="0">56</Step>
+  </Function>
   <Monitor DisplayMode="0" ShowLabels="0">
    <Font>Arial,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
    <ChannelStyle>0</ChannelStyle>
@@ -354,6 +569,27 @@
     <ShowEnableButton>True</ShowEnableButton>
     <Collapsed>False</Collapsed>
     <Disabled>False</Disabled>
+    <SpeedDial Caption="Tempo (BPM)" ID="20">
+     <WindowState Visible="True" X="0" Y="45" Width="150" Height="170"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Visibility>644</Visibility>
+     <Time>897</Time>
+     <AbsoluteValue Minimum="1500" Maximum="300">
+      <Input ID="0" Universe="0" Channel="2"/>
+     </AbsoluteValue>
+     <Function FadeIn="0" FadeOut="0" Duration="9">1</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="8">14</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="8">16</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="10">18</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="8">23</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="8">61</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="8">62</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="8">63</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="8">64</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="8">65</Function>
+    </SpeedDial>
     <SpeedDial Caption="Plynnosc (fade)" ID="27">
      <WindowState Visible="True" X="450" Y="225" Width="150" Height="250"/>
      <Appearance>
@@ -381,76 +617,6 @@
      <Function FadeIn="6" FadeOut="6" Duration="0">21</Function>
      <Function FadeIn="6" FadeOut="6" Duration="0">22</Function>
     </SpeedDial>
-    <SpeedDial Caption="Tempo (BPM)" ID="20">
-     <WindowState Visible="True" X="0" Y="45" Width="150" Height="170"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Visibility>644</Visibility>
-     <Time>897</Time>
-     <AbsoluteValue Minimum="1500" Maximum="300">
-      <Input ID="0" Universe="0" Channel="2"/>
-     </AbsoluteValue>
-     <Function FadeIn="0" FadeOut="0" Duration="9">1</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="8">14</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="8">16</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="10">18</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="8">23</Function>
-    </SpeedDial>
-    <Slider Caption="Pochylenie (tilt)" ID="23" WidgetStyle="Knob" InvertedAppearance="false">
-     <WindowState Visible="True" X="450" Y="45" Width="150" Height="170"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Input ID="0" Universe="0" Channel="5"/>
-     <SliderMode ValueDisplayStyle="Percentage">Level</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="128">
-      <Channel Fixture="0">2</Channel>
-      <Channel Fixture="1">2</Channel>
-     </Level>
-    </Slider>
-    <Button Caption="Zaciemnienie (CAPTURE)" ID="29">
-     <WindowState Visible="True" X="610" Y="225" Width="150" Height="170"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="25"/>
-     <Action Override="1" ForceLTP="1">Flash</Action>
-     <Input ID="0" Universe="0" Channel="14"/>
-    </Button>
-    <Button Caption="Blysk (QUANT)" ID="28">
-     <WindowState Visible="True" X="610" Y="45" Width="150" Height="170"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="24"/>
-     <Action Override="1" ForceLTP="1">Flash</Action>
-     <Input ID="0" Universe="0" Channel="13"/>
-    </Button>
-    <Slider Caption="Ring" ID="26" WidgetStyle="Slider" InvertedAppearance="false">
-     <WindowState Visible="True" X="300" Y="225" Width="150" Height="250"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Input ID="0" Universe="0" Channel="8"/>
-     <SliderMode ValueDisplayStyle="Percentage">Level</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="0">
-      <Channel Fixture="0">11</Channel>
-      <Channel Fixture="1">11</Channel>
-     </Level>
-    </Slider>
-    <Slider Caption="Obrot (pan)" ID="22" WidgetStyle="Knob" InvertedAppearance="false">
-     <WindowState Visible="True" X="300" Y="45" Width="150" Height="170"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Input ID="0" Universe="0" Channel="4"/>
-     <SliderMode ValueDisplayStyle="Percentage">Level</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="0">
-      <Channel Fixture="0">0</Channel>
-      <Channel Fixture="1">0</Channel>
-     </Level>
-    </Slider>
     <Slider Caption="Strobe glow" ID="21" WidgetStyle="Knob" InvertedAppearance="false">
      <WindowState Visible="True" X="150" Y="45" Width="150" Height="170"/>
      <Appearance>
@@ -491,6 +657,60 @@
       <Channel Fixture="1">7</Channel>
      </Level>
     </Slider>
+    <Slider Caption="Pochylenie (tilt)" ID="23" WidgetStyle="Knob" InvertedAppearance="false">
+     <WindowState Visible="True" X="450" Y="45" Width="150" Height="170"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Input ID="0" Universe="0" Channel="5"/>
+     <SliderMode ValueDisplayStyle="Percentage">Level</SliderMode>
+     <Level LowLimit="0" HighLimit="255" Value="128">
+      <Channel Fixture="0">2</Channel>
+      <Channel Fixture="1">2</Channel>
+     </Level>
+    </Slider>
+    <Slider Caption="Ring" ID="26" WidgetStyle="Slider" InvertedAppearance="false">
+     <WindowState Visible="True" X="300" Y="225" Width="150" Height="250"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Input ID="0" Universe="0" Channel="8"/>
+     <SliderMode ValueDisplayStyle="Percentage">Level</SliderMode>
+     <Level LowLimit="0" HighLimit="255" Value="0">
+      <Channel Fixture="0">11</Channel>
+      <Channel Fixture="1">11</Channel>
+     </Level>
+    </Slider>
+    <Slider Caption="Obrot (pan)" ID="22" WidgetStyle="Knob" InvertedAppearance="false">
+     <WindowState Visible="True" X="300" Y="45" Width="150" Height="170"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Input ID="0" Universe="0" Channel="4"/>
+     <SliderMode ValueDisplayStyle="Percentage">Level</SliderMode>
+     <Level LowLimit="0" HighLimit="255" Value="0">
+      <Channel Fixture="0">0</Channel>
+      <Channel Fixture="1">0</Channel>
+     </Level>
+    </Slider>
+    <Button Caption="Zaciemnienie (CAPTURE)" ID="29">
+     <WindowState Visible="True" X="610" Y="225" Width="150" Height="170"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="25"/>
+     <Action Override="1" ForceLTP="1">Flash</Action>
+     <Input ID="0" Universe="0" Channel="14"/>
+    </Button>
+    <Button Caption="Blysk (QUANT)" ID="28">
+     <WindowState Visible="True" X="610" Y="45" Width="150" Height="170"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="24"/>
+     <Action Override="1" ForceLTP="1">Flash</Action>
+     <Input ID="0" Universe="0" Channel="13"/>
+    </Button>
    </Frame>
   </Frame>
   <Frame Caption="Page 2" ID="1">
