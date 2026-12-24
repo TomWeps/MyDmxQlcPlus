@@ -181,20 +181,15 @@
    <FixtureVal ID="12">0,255,1,255,2,255,3,255</FixtureVal>
    <FixtureVal ID="13">0,255,1,255,2,255,3,255</FixtureVal>
   </Function>
-  <Function ID="11" Type="Scene" Name="MH-Pos-Forward" Path="MovingHeads/MH-Scenes-Positions">
+  <Function ID="12" Type="Scene" Name="MH-Pos-Down-Forward" Path="MovingHeads/MH-Scenes-Positions">
    <Speed FadeIn="10" FadeOut="10" Duration="0"/>
-   <FixtureVal ID="0">0,156,1,50,2,213,3,82</FixtureVal>
-   <FixtureVal ID="1">0,156,1,51,2,213,3,84</FixtureVal>
-  </Function>
-  <Function ID="12" Type="Scene" Name="MH-Pos-Down" Path="MovingHeads/MH-Scenes-Positions">
-   <Speed FadeIn="10" FadeOut="10" Duration="0"/>
-   <FixtureVal ID="0">0,156,1,49,2,127,3,251</FixtureVal>
-   <FixtureVal ID="1">0,156,1,50,2,127,3,251</FixtureVal>
+   <FixtureVal ID="0">0,170,1,170,2,0,3,0</FixtureVal>
+   <FixtureVal ID="1">0,170,1,170,2,0,3,0</FixtureVal>
   </Function>
   <Function ID="13" Type="Scene" Name="MH-Pos-Up" Path="MovingHeads/MH-Scenes-Positions">
    <Speed FadeIn="10" FadeOut="10" Duration="0"/>
-   <FixtureVal ID="0">0,156,1,49,2,255,3,255</FixtureVal>
-   <FixtureVal ID="1">0,156,1,50,2,255,3,255</FixtureVal>
+   <FixtureVal ID="0">0,170,1,170,2,127,3,255</FixtureVal>
+   <FixtureVal ID="1">0,170,1,170,2,127,3,255</FixtureVal>
   </Function>
   <Function ID="14" Type="Chaser" Name="MH-Chaser-Vertical" Path="MovingHeads/MH-Sekwencje">
    <Speed FadeIn="0" FadeOut="0" Duration="3588"/>
@@ -333,6 +328,25 @@
    <ShowEnableButton>True</ShowEnableButton>
    <Collapsed>False</Collapsed>
    <Disabled>False</Disabled>
+   <Frame Caption="Pady" ID="30">
+    <WindowState Visible="True" X="15" Y="495" Width="770" Height="420"/>
+    <AllowResize>True</AllowResize>
+    <ShowHeader>True</ShowHeader>
+    <ShowEnableButton>False</ShowEnableButton>
+    <Collapsed>False</Collapsed>
+    <Disabled>False</Disabled>
+    <Multipage PagesNum="4" CurrentPage="0"/>
+    <Next>
+     <Input ID="0" Universe="0" Channel="40"/>
+    </Next>
+    <Previous>
+     <Input ID="1" Universe="0" Channel="39"/>
+    </Previous>
+    <Shortcut Page="0" Name="Glowna"/>
+    <Shortcut Page="1" Name="Glowy"/>
+    <Shortcut Page="2" Name="Zarowki"/>
+    <Shortcut Page="3" Name="Programy"/>
+   </Frame>
    <Frame Caption="F1 galki i suwaki" ID="10">
     <WindowState Visible="True" X="15" Y="0" Width="770" Height="485"/>
     <AllowResize>True</AllowResize>
@@ -340,6 +354,49 @@
     <ShowEnableButton>True</ShowEnableButton>
     <Collapsed>False</Collapsed>
     <Disabled>False</Disabled>
+    <SpeedDial Caption="Plynnosc (fade)" ID="27">
+     <WindowState Visible="True" X="450" Y="225" Width="150" Height="250"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Visibility>644</Visibility>
+     <Time>10</Time>
+     <AbsoluteValue Minimum="10" Maximum="4000">
+      <Input ID="0" Universe="0" Channel="9"/>
+     </AbsoluteValue>
+     <Function FadeIn="6" FadeOut="6" Duration="0">2</Function>
+     <Function FadeIn="6" FadeOut="6" Duration="0">3</Function>
+     <Function FadeIn="6" FadeOut="6" Duration="0">4</Function>
+     <Function FadeIn="6" FadeOut="6" Duration="0">5</Function>
+     <Function FadeIn="6" FadeOut="6" Duration="0">6</Function>
+     <Function FadeIn="6" FadeOut="6" Duration="0">7</Function>
+     <Function FadeIn="6" FadeOut="6" Duration="0">8</Function>
+     <Function FadeIn="6" FadeOut="6" Duration="0">9</Function>
+     <Function FadeIn="6" FadeOut="6" Duration="0">10</Function>
+     <Function FadeIn="6" FadeOut="6" Duration="0">11</Function>
+     <Function FadeIn="6" FadeOut="6" Duration="0">12</Function>
+     <Function FadeIn="6" FadeOut="6" Duration="0">13</Function>
+     <Function FadeIn="6" FadeOut="6" Duration="0">19</Function>
+     <Function FadeIn="6" FadeOut="6" Duration="0">20</Function>
+     <Function FadeIn="6" FadeOut="6" Duration="0">21</Function>
+     <Function FadeIn="6" FadeOut="6" Duration="0">22</Function>
+    </SpeedDial>
+    <SpeedDial Caption="Tempo (BPM)" ID="20">
+     <WindowState Visible="True" X="0" Y="45" Width="150" Height="170"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Visibility>644</Visibility>
+     <Time>897</Time>
+     <AbsoluteValue Minimum="1500" Maximum="300">
+      <Input ID="0" Universe="0" Channel="2"/>
+     </AbsoluteValue>
+     <Function FadeIn="0" FadeOut="0" Duration="9">1</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="8">14</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="8">16</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="10">18</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="8">23</Function>
+    </SpeedDial>
     <Slider Caption="Pochylenie (tilt)" ID="23" WidgetStyle="Knob" InvertedAppearance="false">
      <WindowState Visible="True" X="450" Y="45" Width="150" Height="170"/>
      <Appearance>
@@ -347,11 +404,29 @@
      </Appearance>
      <Input ID="0" Universe="0" Channel="5"/>
      <SliderMode ValueDisplayStyle="Percentage">Level</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="0">
+     <Level LowLimit="0" HighLimit="255" Value="128">
       <Channel Fixture="0">2</Channel>
       <Channel Fixture="1">2</Channel>
      </Level>
     </Slider>
+    <Button Caption="Zaciemnienie (CAPTURE)" ID="29">
+     <WindowState Visible="True" X="610" Y="225" Width="150" Height="170"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="25"/>
+     <Action Override="1" ForceLTP="1">Flash</Action>
+     <Input ID="0" Universe="0" Channel="14"/>
+    </Button>
+    <Button Caption="Blysk (QUANT)" ID="28">
+     <WindowState Visible="True" X="610" Y="45" Width="150" Height="170"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="24"/>
+     <Action Override="1" ForceLTP="1">Flash</Action>
+     <Input ID="0" Universe="0" Channel="13"/>
+    </Button>
     <Slider Caption="Ring" ID="26" WidgetStyle="Slider" InvertedAppearance="false">
      <WindowState Visible="True" X="300" Y="225" Width="150" Height="250"/>
      <Appearance>
@@ -371,7 +446,7 @@
      </Appearance>
      <Input ID="0" Universe="0" Channel="4"/>
      <SliderMode ValueDisplayStyle="Percentage">Level</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="164">
+     <Level LowLimit="0" HighLimit="255" Value="0">
       <Channel Fixture="0">0</Channel>
       <Channel Fixture="1">0</Channel>
      </Level>
@@ -416,86 +491,6 @@
       <Channel Fixture="1">7</Channel>
      </Level>
     </Slider>
-    <Button Caption="Zaciemnienie (CAPTURE)" ID="29">
-     <WindowState Visible="True" X="610" Y="225" Width="150" Height="170"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="25"/>
-     <Action Override="1" ForceLTP="1">Flash</Action>
-     <Input ID="0" Universe="0" Channel="14"/>
-    </Button>
-    <Button Caption="Blysk (QUANT)" ID="28">
-     <WindowState Visible="True" X="610" Y="45" Width="150" Height="170"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="24"/>
-     <Action Override="1" ForceLTP="1">Flash</Action>
-     <Input ID="0" Universe="0" Channel="13"/>
-    </Button>
-    <SpeedDial Caption="Tempo (BPM)" ID="20">
-     <WindowState Visible="True" X="0" Y="45" Width="150" Height="170"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Visibility>644</Visibility>
-     <Time>897</Time>
-     <AbsoluteValue Minimum="1500" Maximum="300">
-      <Input ID="0" Universe="0" Channel="2"/>
-     </AbsoluteValue>
-     <Function FadeIn="0" FadeOut="0" Duration="9">1</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="8">14</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="8">16</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="10">18</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="8">23</Function>
-    </SpeedDial>
-    <SpeedDial Caption="Plynnosc (fade)" ID="27">
-     <WindowState Visible="True" X="450" Y="225" Width="150" Height="250"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Visibility>644</Visibility>
-     <Time>10</Time>
-     <AbsoluteValue Minimum="10" Maximum="4000">
-      <Input ID="0" Universe="0" Channel="9"/>
-     </AbsoluteValue>
-     <Function FadeIn="6" FadeOut="6" Duration="0">2</Function>
-     <Function FadeIn="6" FadeOut="6" Duration="0">3</Function>
-     <Function FadeIn="6" FadeOut="6" Duration="0">4</Function>
-     <Function FadeIn="6" FadeOut="6" Duration="0">5</Function>
-     <Function FadeIn="6" FadeOut="6" Duration="0">6</Function>
-     <Function FadeIn="6" FadeOut="6" Duration="0">7</Function>
-     <Function FadeIn="6" FadeOut="6" Duration="0">8</Function>
-     <Function FadeIn="6" FadeOut="6" Duration="0">9</Function>
-     <Function FadeIn="6" FadeOut="6" Duration="0">10</Function>
-     <Function FadeIn="6" FadeOut="6" Duration="0">11</Function>
-     <Function FadeIn="6" FadeOut="6" Duration="0">12</Function>
-     <Function FadeIn="6" FadeOut="6" Duration="0">13</Function>
-     <Function FadeIn="6" FadeOut="6" Duration="0">19</Function>
-     <Function FadeIn="6" FadeOut="6" Duration="0">20</Function>
-     <Function FadeIn="6" FadeOut="6" Duration="0">21</Function>
-     <Function FadeIn="6" FadeOut="6" Duration="0">22</Function>
-    </SpeedDial>
-   </Frame>
-   <Frame Caption="Pady" ID="30">
-    <WindowState Visible="True" X="15" Y="495" Width="770" Height="420"/>
-    <AllowResize>True</AllowResize>
-    <ShowHeader>True</ShowHeader>
-    <ShowEnableButton>False</ShowEnableButton>
-    <Collapsed>False</Collapsed>
-    <Disabled>False</Disabled>
-    <Multipage PagesNum="4" CurrentPage="0"/>
-    <Next>
-     <Input ID="0" Universe="0" Channel="40"/>
-    </Next>
-    <Previous>
-     <Input ID="1" Universe="0" Channel="39"/>
-    </Previous>
-    <Shortcut Page="0" Name="Glowna"/>
-    <Shortcut Page="1" Name="Glowy"/>
-    <Shortcut Page="2" Name="Zarowki"/>
-    <Shortcut Page="3" Name="Programy"/>
    </Frame>
   </Frame>
   <Frame Caption="Page 2" ID="1">
