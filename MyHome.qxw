@@ -3,23 +3,24 @@
 <Workspace xmlns="http://www.qlcplus.org/Workspace" CurrentWindow="FIXANDFUNC">
  <Creator>
   <Name>Q Light Controller Plus</Name>
-  <Version>5.1.0</Version>
+  <Version>5.3.0</Version>
   <Author>Tomasz Weps</Author>
  </Creator>
  <Engine>
   <InputOutputMap>
    <BeatGenerator BeatType="Internal" BPM="120"/>
+   <NetworkServer Type="Native" AutoStart="False" Name="QLC+_A000A18" Password=""/>
    <Universe Name="Universe 1" ID="0">
-    <Input Plugin="MIDI" UID="Traktor Kontrol F1 - 1 Input" Line="0">
+    <Input Plugin="MIDI" Name="Traktor Kontrol F1 - 1 Input" UID="32893" Line="0">
      <PluginParameters midichannel="12"/>
     </Input>
-    <Output Plugin="DMX USB" UID="FT232R USB UART (S/N: BG01UFYZ)" Line="0">
+    <Output Plugin="DMX USB" Name="FT232R USB UART (S/N: BG01UFYZ)" UID="" Line="0">
      <PluginParameters UniverseChannels="24"/>
     </Output>
    </Universe>
    <Universe Name="Universe 2" ID="1">
-    <Output Plugin="ArtNet" UID="10.0.10.24" Line="0">
-     <PluginParameters outputIP="10.0.10.10"/>
+    <Output Plugin="ArtNet" Name="10.0.10.24" UID="" Line="0">
+     <PluginParameters UniverseChannels="24" outputIP="10.0.10.10"/>
     </Output>
    </Universe>
   </InputOutputMap>
@@ -245,6 +246,7 @@
    <Rotation>0</Rotation>
    <StartOffset>0</StartOffset>
    <IsRelative>0</IsRelative>
+   <DimmerControl>0</DimmerControl>
    <Axis Name="X">
     <Offset>154</Offset>
     <Frequency>2</Frequency>
@@ -338,6 +340,24 @@
     <ShowEnableButton>True</ShowEnableButton>
     <Collapsed>False</Collapsed>
     <Disabled>False</Disabled>
+    <Button Caption="Blysk (QUANT)" ID="28">
+     <WindowState Visible="True" X="610" Y="45" Width="150" Height="170"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="24"/>
+     <Action Override="1" ForceLTP="1">Flash</Action>
+     <Input ID="0" Universe="0" Channel="13"/>
+    </Button>
+    <Button Caption="Zaciemnienie (CAPTURE)" ID="29">
+     <WindowState Visible="True" X="610" Y="225" Width="150" Height="170"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="25"/>
+     <Action Override="1" ForceLTP="1">Flash</Action>
+     <Input ID="0" Universe="0" Channel="14"/>
+    </Button>
     <Slider Caption="Ring" ID="26" WidgetStyle="Slider" InvertedAppearance="false">
      <WindowState Visible="True" X="300" Y="225" Width="150" Height="250"/>
      <Appearance>
@@ -457,24 +477,6 @@
      <Function FadeIn="0" FadeOut="0" Duration="10">18</Function>
      <Function FadeIn="0" FadeOut="0" Duration="8">23</Function>
     </SpeedDial>
-    <Button Caption="Zaciemnienie (CAPTURE)" ID="29">
-     <WindowState Visible="True" X="610" Y="225" Width="150" Height="170"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="25"/>
-     <Action Override="1" ForceLTP="1">Flash</Action>
-     <Input ID="0" Universe="0" Channel="14"/>
-    </Button>
-    <Button Caption="Blysk (QUANT)" ID="28">
-     <WindowState Visible="True" X="610" Y="45" Width="150" Height="170"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Function ID="24"/>
-     <Action Override="1" ForceLTP="1">Flash</Action>
-     <Input ID="0" Universe="0" Channel="13"/>
-    </Button>
    </Frame>
    <Frame Caption="Pady" ID="30">
     <WindowState Visible="True" X="15" Y="495" Width="770" Height="420"/>
