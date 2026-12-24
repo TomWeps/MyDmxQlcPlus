@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE Workspace>
-<Workspace xmlns="http://www.qlcplus.org/Workspace" CurrentWindow="IOMGR">
+<Workspace xmlns="http://www.qlcplus.org/Workspace" CurrentWindow="FIXANDFUNC">
  <Creator>
   <Name>Q Light Controller Plus</Name>
   <Version>5.3.0</Version>
@@ -116,7 +116,7 @@
    <Head X="4" Y="5" Fixture="11">0</Head>
    <Head X="4" Y="6" Fixture="12">0</Head>
   </FixtureGroup>
-  <Function ID="1" Type="Chaser" Name="WiZ-Blue-Red" Path="WiZ-Sekwencje">
+  <Function ID="1" Type="Chaser" Name="WiZ-Blue-Red" Path="WiZ/WiZ-Sekwencje">
    <Speed FadeIn="0" FadeOut="0" Duration="7176"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
@@ -124,7 +124,7 @@
    <Step Number="0" FadeIn="0" Hold="4000" FadeOut="0">5</Step>
    <Step Number="1" FadeIn="0" Hold="4000" FadeOut="0">2</Step>
   </Function>
-  <Function ID="2" Type="Scene" Name="WiZ-Red" Path="WiZ-Scenes">
+  <Function ID="2" Type="Scene" Name="WiZ-Red" Path="WiZ/WiZ-Scenes">
    <Speed FadeIn="10" FadeOut="10" Duration="0"/>
    <FixtureVal ID="8">0,255,1,0,2,0,3,255</FixtureVal>
    <FixtureVal ID="9">0,255,1,0,2,0,3,255</FixtureVal>
@@ -143,7 +143,7 @@
    <FixtureVal ID="0">4,12,7,255</FixtureVal>
    <FixtureVal ID="1">4,12,7,255</FixtureVal>
   </Function>
-  <Function ID="5" Type="Scene" Name="WiZ-Blue" Path="WiZ-Scenes">
+  <Function ID="5" Type="Scene" Name="WiZ-Blue" Path="WiZ/WiZ-Scenes">
    <Speed FadeIn="10" FadeOut="10" Duration="0"/>
    <FixtureVal ID="8">0,0,1,0,2,255,3,255</FixtureVal>
    <FixtureVal ID="9">0,0,1,0,2,255,3,255</FixtureVal>
@@ -172,7 +172,7 @@
    <FixtureVal ID="0">4,53,7,255</FixtureVal>
    <FixtureVal ID="1">4,53,7,255</FixtureVal>
   </Function>
-  <Function ID="10" Type="Scene" Name="WiZ-White" Path="WiZ-Scenes">
+  <Function ID="10" Type="Scene" Name="WiZ-White" Path="WiZ/WiZ-Scenes">
    <Speed FadeIn="10" FadeOut="10" Duration="0"/>
    <FixtureVal ID="8">0,255,1,255,2,255,3,255</FixtureVal>
    <FixtureVal ID="9">0,255,1,255,2,255,3,255</FixtureVal>
@@ -333,25 +333,6 @@
    <ShowEnableButton>True</ShowEnableButton>
    <Collapsed>False</Collapsed>
    <Disabled>False</Disabled>
-   <Frame Caption="Pady" ID="30">
-    <WindowState Visible="True" X="15" Y="495" Width="770" Height="420"/>
-    <AllowResize>True</AllowResize>
-    <ShowHeader>True</ShowHeader>
-    <ShowEnableButton>False</ShowEnableButton>
-    <Collapsed>False</Collapsed>
-    <Disabled>False</Disabled>
-    <Multipage PagesNum="4" CurrentPage="0"/>
-    <Next>
-     <Input ID="0" Universe="0" Channel="40"/>
-    </Next>
-    <Previous>
-     <Input ID="1" Universe="0" Channel="39"/>
-    </Previous>
-    <Shortcut Page="0" Name="Glowna"/>
-    <Shortcut Page="1" Name="Glowy"/>
-    <Shortcut Page="2" Name="Zarowki"/>
-    <Shortcut Page="3" Name="Programy"/>
-   </Frame>
    <Frame Caption="F1 galki i suwaki" ID="10">
     <WindowState Visible="True" X="15" Y="0" Width="770" Height="485"/>
     <AllowResize>True</AllowResize>
@@ -359,15 +340,82 @@
     <ShowEnableButton>True</ShowEnableButton>
     <Collapsed>False</Collapsed>
     <Disabled>False</Disabled>
-    <Button Caption="Blysk (QUANT)" ID="28">
-     <WindowState Visible="True" X="610" Y="45" Width="150" Height="170"/>
+    <Slider Caption="Pochylenie (tilt)" ID="23" WidgetStyle="Knob" InvertedAppearance="false">
+     <WindowState Visible="True" X="450" Y="45" Width="150" Height="170"/>
      <Appearance>
       <BackgroundColor>4282664004</BackgroundColor>
      </Appearance>
-     <Function ID="24"/>
-     <Action Override="1" ForceLTP="1">Flash</Action>
-     <Input ID="0" Universe="0" Channel="13"/>
-    </Button>
+     <Input ID="0" Universe="0" Channel="5"/>
+     <SliderMode ValueDisplayStyle="Percentage">Level</SliderMode>
+     <Level LowLimit="0" HighLimit="255" Value="0">
+      <Channel Fixture="0">2</Channel>
+      <Channel Fixture="1">2</Channel>
+     </Level>
+    </Slider>
+    <Slider Caption="Ring" ID="26" WidgetStyle="Slider" InvertedAppearance="false">
+     <WindowState Visible="True" X="300" Y="225" Width="150" Height="250"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Input ID="0" Universe="0" Channel="8"/>
+     <SliderMode ValueDisplayStyle="Percentage">Level</SliderMode>
+     <Level LowLimit="0" HighLimit="255" Value="0">
+      <Channel Fixture="0">11</Channel>
+      <Channel Fixture="1">11</Channel>
+     </Level>
+    </Slider>
+    <Slider Caption="Obrot (pan)" ID="22" WidgetStyle="Knob" InvertedAppearance="false">
+     <WindowState Visible="True" X="300" Y="45" Width="150" Height="170"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Input ID="0" Universe="0" Channel="4"/>
+     <SliderMode ValueDisplayStyle="Percentage">Level</SliderMode>
+     <Level LowLimit="0" HighLimit="255" Value="164">
+      <Channel Fixture="0">0</Channel>
+      <Channel Fixture="1">0</Channel>
+     </Level>
+    </Slider>
+    <Slider Caption="Strobe glow" ID="21" WidgetStyle="Knob" InvertedAppearance="false">
+     <WindowState Visible="True" X="150" Y="45" Width="150" Height="170"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Input ID="0" Universe="0" Channel="3"/>
+     <SliderMode ValueDisplayStyle="Percentage">Level</SliderMode>
+     <Level LowLimit="0" HighLimit="250" Value="0">
+      <Channel Fixture="0">6</Channel>
+      <Channel Fixture="1">6</Channel>
+     </Level>
+    </Slider>
+    <Slider Caption="Dimmer zarowek" ID="25" WidgetStyle="Slider" InvertedAppearance="false">
+     <WindowState Visible="True" X="150" Y="225" Width="150" Height="250"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Input ID="0" Universe="0" Channel="7"/>
+     <SliderMode ValueDisplayStyle="Percentage" Monitor="true">Level</SliderMode>
+     <Level LowLimit="0" HighLimit="255" Value="0">
+      <Channel Fixture="8">3</Channel>
+      <Channel Fixture="9">3</Channel>
+      <Channel Fixture="10">3</Channel>
+      <Channel Fixture="11">3</Channel>
+      <Channel Fixture="12">3</Channel>
+      <Channel Fixture="13">3</Channel>
+     </Level>
+    </Slider>
+    <Slider Caption="Dimmer glow" ID="24" WidgetStyle="Slider" InvertedAppearance="false">
+     <WindowState Visible="True" X="0" Y="225" Width="150" Height="250"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Input ID="0" Universe="0" Channel="6"/>
+     <SliderMode ValueDisplayStyle="Percentage" Monitor="true">Level</SliderMode>
+     <Level LowLimit="0" HighLimit="255" Value="0">
+      <Channel Fixture="0">7</Channel>
+      <Channel Fixture="1">7</Channel>
+     </Level>
+    </Slider>
     <Button Caption="Zaciemnienie (CAPTURE)" ID="29">
      <WindowState Visible="True" X="610" Y="225" Width="150" Height="170"/>
      <Appearance>
@@ -376,6 +424,15 @@
      <Function ID="25"/>
      <Action Override="1" ForceLTP="1">Flash</Action>
      <Input ID="0" Universe="0" Channel="14"/>
+    </Button>
+    <Button Caption="Blysk (QUANT)" ID="28">
+     <WindowState Visible="True" X="610" Y="45" Width="150" Height="170"/>
+     <Appearance>
+      <BackgroundColor>4282664004</BackgroundColor>
+     </Appearance>
+     <Function ID="24"/>
+     <Action Override="1" ForceLTP="1">Flash</Action>
+     <Input ID="0" Universe="0" Channel="13"/>
     </Button>
     <SpeedDial Caption="Tempo (BPM)" ID="20">
      <WindowState Visible="True" X="0" Y="45" Width="150" Height="170"/>
@@ -420,82 +477,25 @@
      <Function FadeIn="6" FadeOut="6" Duration="0">21</Function>
      <Function FadeIn="6" FadeOut="6" Duration="0">22</Function>
     </SpeedDial>
-    <Slider Caption="Dimmer zarowek" ID="25" WidgetStyle="Slider" InvertedAppearance="false">
-     <WindowState Visible="True" X="150" Y="225" Width="150" Height="250"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Input ID="0" Universe="0" Channel="7"/>
-     <SliderMode ValueDisplayStyle="Percentage" Monitor="true">Level</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="0">
-      <Channel Fixture="8">3</Channel>
-      <Channel Fixture="9">3</Channel>
-      <Channel Fixture="10">3</Channel>
-      <Channel Fixture="11">3</Channel>
-      <Channel Fixture="12">3</Channel>
-      <Channel Fixture="13">3</Channel>
-     </Level>
-    </Slider>
-    <Slider Caption="Strobe glow" ID="21" WidgetStyle="Knob" InvertedAppearance="false">
-     <WindowState Visible="True" X="150" Y="45" Width="150" Height="170"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Input ID="0" Universe="0" Channel="3"/>
-     <SliderMode ValueDisplayStyle="Percentage">Level</SliderMode>
-     <Level LowLimit="0" HighLimit="250" Value="0">
-      <Channel Fixture="0">6</Channel>
-      <Channel Fixture="1">6</Channel>
-     </Level>
-    </Slider>
-    <Slider Caption="Obrot (pan)" ID="22" WidgetStyle="Knob" InvertedAppearance="false">
-     <WindowState Visible="True" X="300" Y="45" Width="150" Height="170"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Input ID="0" Universe="0" Channel="4"/>
-     <SliderMode ValueDisplayStyle="Percentage">Level</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="164">
-      <Channel Fixture="0">0</Channel>
-      <Channel Fixture="1">0</Channel>
-     </Level>
-    </Slider>
-    <Slider Caption="Ring" ID="26" WidgetStyle="Slider" InvertedAppearance="false">
-     <WindowState Visible="True" X="300" Y="225" Width="150" Height="250"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Input ID="0" Universe="0" Channel="8"/>
-     <SliderMode ValueDisplayStyle="Percentage">Level</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="0">
-      <Channel Fixture="0">11</Channel>
-      <Channel Fixture="1">11</Channel>
-     </Level>
-    </Slider>
-    <Slider Caption="Dimmer glow" ID="24" WidgetStyle="Slider" InvertedAppearance="false">
-     <WindowState Visible="True" X="0" Y="225" Width="150" Height="250"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Input ID="0" Universe="0" Channel="6"/>
-     <SliderMode ValueDisplayStyle="Percentage" Monitor="true">Level</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="0">
-      <Channel Fixture="0">7</Channel>
-      <Channel Fixture="1">7</Channel>
-     </Level>
-    </Slider>
-    <Slider Caption="Pochylenie (tilt)" ID="23" WidgetStyle="Knob" InvertedAppearance="false">
-     <WindowState Visible="True" X="450" Y="45" Width="150" Height="170"/>
-     <Appearance>
-      <BackgroundColor>4282664004</BackgroundColor>
-     </Appearance>
-     <Input ID="0" Universe="0" Channel="5"/>
-     <SliderMode ValueDisplayStyle="Percentage">Level</SliderMode>
-     <Level LowLimit="0" HighLimit="255" Value="0">
-      <Channel Fixture="0">2</Channel>
-      <Channel Fixture="1">2</Channel>
-     </Level>
-    </Slider>
+   </Frame>
+   <Frame Caption="Pady" ID="30">
+    <WindowState Visible="True" X="15" Y="495" Width="770" Height="420"/>
+    <AllowResize>True</AllowResize>
+    <ShowHeader>True</ShowHeader>
+    <ShowEnableButton>False</ShowEnableButton>
+    <Collapsed>False</Collapsed>
+    <Disabled>False</Disabled>
+    <Multipage PagesNum="4" CurrentPage="0"/>
+    <Next>
+     <Input ID="0" Universe="0" Channel="40"/>
+    </Next>
+    <Previous>
+     <Input ID="1" Universe="0" Channel="39"/>
+    </Previous>
+    <Shortcut Page="0" Name="Glowna"/>
+    <Shortcut Page="1" Name="Glowy"/>
+    <Shortcut Page="2" Name="Zarowki"/>
+    <Shortcut Page="3" Name="Programy"/>
    </Frame>
   </Frame>
   <Frame Caption="Page 2" ID="1">
